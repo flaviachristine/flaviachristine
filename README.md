@@ -8,12 +8,12 @@ I'm currently studying Systems Analysis & Development at **SPTech (São Paulo Te
 
 ```ts
 const importantLinks: ImportantLinks = {
-  🌐 LinkedIn: 'https://www.linkedin.com/in/flávia-hidalgo-57526a270/',
+  🌐 LinkedIn: '(https://www.linkedin.com/in/flaviachp)',
   📧 Email:    'flaviachristinehp@gmail.com',
 }
 ```
 
-💬 You can find me on [LinkedIn](https://www.linkedin.com/in/flávia-hidalgo-57526a270/) or by email [flaviachristinehp@gmail.com](mailto:flaviachristinehp@gmail.com). I'm always open to connecting!
+💬 You can find me on [LinkedIn](https://www.linkedin.com/in/flaviachp) or by email [flaviachristinehp@gmail.com](mailto:flaviachristinehp@gmail.com). I'm always open to connecting!
 
 ---
 
